@@ -14,6 +14,11 @@ const css = `
   table { border-collapse: collapse; width: 100%; }
   th, td { text-align: left; padding: .35rem .75rem .35rem 0; border-bottom: 1px solid var(--line); }
   th { color: var(--mute); font-weight: normal; }
+  .digest-table { overflow-x: auto; }
+  .digest-table th, .digest-table td { vertical-align: top; }
+  .digest-table th[scope="row"] { color: var(--fg); }
+  .digest-table td { overflow-wrap: anywhere; }
+  .digest-table td:has(time) { min-width: 16ch; }
   .warn { color: var(--warn); }
   .mute { color: var(--mute); }
 `;
